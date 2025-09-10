@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+langchain
+langgraph
+python-dotenv
+# Add other dependencies here as we build
+# e.g., langchain-openai, langchain-google-genai, sqlalchemy, psycopg2-binary
